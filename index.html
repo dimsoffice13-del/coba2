@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="POT — kenali produk unggulan kami melalui pengalaman 3D interaktif.">
+  <meta name="theme-color" content="#17251c">
+  <title>POT — Produk Pilihan dari Alam</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+</head>
+<body>
+  <div class="page-grain"></div>
+  <header class="header">
+    <a class="logo" href="#home"><span class="logo-icon">P</span><span>POT<span class="logo-dot">.</span></span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Buka navigasi"><span></span><span></span></button>
+    <nav id="nav">
+      <a href="#home">Beranda</a><a href="#produk">Produk</a><a href="#cerita">Cerita Kami</a>
+      <a class="nav-contact" href="#kontak">Hubungi Kami <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> TERINSPIRASI DARI ALAM</div>
+        <h1>Sederhana,<br><em>alami,</em> bermakna.</h1>
+        <p class="intro">Temukan produk pilihan kami dengan tampilan yang lebih dekat dan pengalaman 3D yang interaktif. Kenali bentuk serta detailnya dari berbagai sudut.</p>
+        <div class="hero-buttons">
+          <a class="btn btn-primary" href="#produk">Lihat Produk <span>↘</span></a>
+          <a class="under-link" href="#cerita">Kenali POT</a>
+        </div>
+        <div class="nature-note"><span class="leaf-symbol">✳</span><span>Dibuat untuk menemani kebutuhan sehari-hari.</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="sun-disc"></div><div class="hero-ring ring-one"></div><div class="hero-ring ring-two"></div>
+        <div class="hero-label"><i></i> PRODUK UNGGULAN</div>
+        <div class="plant plant-left"><b></b><i></i><i></i><i></i></div>
+        <div class="plant plant-right"><b></b><i></i><i></i><i></i></div>
+        <div class="model-stage">
+          <model-viewer id="mainViewer" src="models/produk-utama.glb" alt="Model 3D produk utama POT" camera-controls auto-rotate rotation-per-second="15deg" shadow-intensity="1" exposure="1" environment-image="neutral" camera-orbit="25deg 70deg 2.8m">
+            <div slot="progress-bar" class="progress"><span></span></div>
+          </model-viewer>
+          <div class="model-placeholder" id="modelPlaceholder">
+            <span class="placeholder-leaf">✳</span>
+            <strong>Model 3D produkmu</strong>
+            <small>Letakkan file produk-utama.glb<br>di dalam folder models</small>
+          </div>
+        </div>
+        <div class="rotate-hint"><span>↻</span> Putar dan perbesar objek</div>
+        <div class="hero-caption"><small>VISUALISASI PRODUK</small><strong>Detail dari setiap sisi.</strong></div>
+      </div>
+      <div class="scroll-cue"><span></span> GULIR UNTUK MENJELAJAHI</div>
+    </section>
+
+    <section class="product-section wrap" id="produk">
+      <div class="section-top">
+        <div><div class="eyebrow"><span></span> PILIHAN POT</div><h2>Satu produk.<br><em>Banyak detail.</em></h2></div>
+        <p>Kami berfokus pada satu produk unggulan. Lihat model 3D, baca informasinya, lalu hubungi kami untuk pemesanan.</p>
+      </div>
+      <div class="product-feature">
+        <div class="feature-image">
+          <div class="feature-circle"></div>
+          <div class="feature-leaf leaf-a">✳</div><div class="feature-leaf leaf-b">✳</div>
+          <div class="feature-product-mark">POT<span>.</span></div>
+          <div class="feature-image-caption">PILIHAN UTAMA · POT</div>
+        </div>
+        <div class="feature-content">
+          <div class="product-kicker">PRODUK UNGGULAN</div>
+          <h3 id="productName">Nama Produk Kamu</h3>
+          <p id="productDescription">Tuliskan deskripsi singkat produk di sini. Ceritakan fungsi, keunggulan, dan alasan produk ini layak dipilih.</p>
+          <div class="detail-list">
+            <div><span>Kategori</span><strong id="productCategory">Kategori produk</strong></div>
+            <div><span>Material</span><strong id="productMaterial">Material produk</strong></div>
+            <div><span>Ukuran</span><strong id="productSize">Ukuran produk</strong></div>
+            <div><span>Harga</span><strong id="productPrice">Hubungi untuk harga</strong></div>
+          </div>
+          <a class="btn btn-primary order-btn" id="orderBtn" href="#" target="_blank" rel="noopener">Pesan via WhatsApp <span>↗</span></a>
+          <small class="price-note">Informasi harga dan ketersediaan dapat ditanyakan langsung.</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="story wrap" id="cerita">
+      <div class="story-copy">
+        <div class="eyebrow"><span></span> TENTANG POT</div>
+        <h2>Lebih dekat dengan<br><em>setiap detail.</em></h2>
+        <p>POT menghadirkan cara sederhana untuk mengenal sebuah produk. Melalui visual 3D, kamu dapat melihat bentuk dan detail produk sebelum memutuskan untuk memesannya.</p>
+        <p>Geser model untuk memutar, gunakan scroll atau pinch untuk memperbesar, dan jelajahi produk dari sudut pandangmu sendiri.</p>
+      </div>
+      <div class="story-card">
+        <div class="story-top"><span>RUANG EKSPOLORASI 3D</span><span class="online"><i></i> INTERAKTIF</span></div>
+        <model-viewer src="models/produk-utama.glb" alt="Tampilan 3D produk POT" camera-controls auto-rotate rotation-per-second="12deg" shadow-intensity="1" exposure="1" environment-image="neutral"></model-viewer>
+        <div class="story-bottom">↻ <span>Geser untuk memutar · Scroll untuk zoom</span></div>
+      </div>
+    </section>
+    <section class="product-gallery">
+  <h2>Galeri Produk</h2>
+  <p>Lihat produk kami dari berbagai sudut.</p>
+
+  <div class="gallery-container">
+    <img src="images/produk-1.jpg" alt="Foto produk 1">
+    <img src="images/produk-2.jpg" alt="Foto produk 2">
+    <img src="images/produk-3.jpg" alt="Foto produk 3">
+  </div>
+</section>
+
+    <section class="contact wrap" id="kontak">
+      <div class="contact-inner">
+        <div class="contact-decoration">✳</div>
+        <div class="eyebrow"><span></span> SIAP MEMILIKI PRODUK INI?</div>
+        <h2>Mulai dengan<br><em>percakapan sederhana.</em></h2>
+        <p>Hubungi kami untuk bertanya tentang produk, detail, harga, dan proses pemesanan.</p>
+        <a class="btn btn-light" id="contactBtn" href="#" target="_blank" rel="noopener">Hubungi melalui WhatsApp <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <a class="logo" href="#home"><span class="logo-icon">P</span><span>POT<span class="logo-dot">.</span></span></a>
+    <span>Alami dalam tampilan. Dekat dalam pengalaman.</span>
+    <small>© <span id="year"></span> POT</small>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
